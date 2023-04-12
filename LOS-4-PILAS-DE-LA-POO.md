@@ -23,3 +23,9 @@ El paradigma con el que nos enseñan a programar, a la mayoría, es secuencial o
 # Herencia
 
 [Mapa Mental4](https://view.genial.ly/64372f8c7736180019069469/interactive-content-abstraccion-la-poo)
+
+#  ¿Por qué los lenguajes orientados a objetos dan soporte a la POO?
+
+
+
+# ¿En que contextos es apropiado aplicar cada uno de los pilares fundamentales de la POO?
