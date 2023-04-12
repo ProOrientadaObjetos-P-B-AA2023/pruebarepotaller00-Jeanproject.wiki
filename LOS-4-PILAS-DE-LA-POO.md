@@ -13,3 +13,4 @@ El paradigma con el que nos enseñan a programar, a la mayoría, es secuencial o
 Una abstracción se enfoca en la visión externa de un objeto,  separa el comportamiento  específico de un objeto, a esta división que realiza se le conoce como la barrera de abstracción, la cuál se consigue aplicando el principio de mínimo compromiso.
 
 [Mapa Mental](https://view.genial.ly/64372f8c7736180019069469/interactive-content-abstraccion-la-poo)
+[Mapa Mental2](https://view.genial.ly/64372f8c7736180019069469/interactive-content-abstraccion-la-poo)
