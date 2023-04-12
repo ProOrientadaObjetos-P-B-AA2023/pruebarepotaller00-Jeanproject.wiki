@@ -26,6 +26,17 @@ El paradigma con el que nos enseñan a programar, a la mayoría, es secuencial o
 
 #  ¿Por qué los lenguajes orientados a objetos dan soporte a la POO?
 
+Esto le permite agregar, modificar o eliminar fácilmente nuevos objetos o funciones para actualizar programas, lo que ahorra tiempo y esfuerzo a los programadores.
+
 
 
 # ¿En que contextos es apropiado aplicar cada uno de los pilares fundamentales de la POO?
+
+Herencia:
+Para compartir características entre derivadas.
+Abstracción:
+Es cuando solo queremos mostrar lo mas relevante.
+Polimorfismo: 
+Un algoritmo adaptable a varias situaciones.
+Encapsulamiento:
+Ocultar información. 
