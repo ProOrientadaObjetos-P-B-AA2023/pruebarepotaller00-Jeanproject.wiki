@@ -34,9 +34,12 @@ Esto le permite agregar, modificar o eliminar fácilmente nuevos objetos o funci
 
 Herencia:
 Para compartir características entre derivadas.
+
 Abstracción:
 Es cuando solo queremos mostrar lo mas relevante.
+
 Polimorfismo: 
 Un algoritmo adaptable a varias situaciones.
+
 Encapsulamiento:
 Ocultar información. 
