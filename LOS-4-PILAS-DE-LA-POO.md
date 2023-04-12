@@ -33,6 +33,8 @@ Esto le permite agregar, modificar o eliminar fácilmente nuevos objetos o funci
 
 # ¿En que contextos es apropiado aplicar cada uno de los pilares fundamentales de la POO?
 
+![](https://static.wikia.nocookie.net/alexanaprogramacioniutirla/images/1/13/Pilares.gif/revision/latest?cb=20100219060401&path-prefix=es)
+
 Herencia:
 Para compartir características entre derivadas.
 
