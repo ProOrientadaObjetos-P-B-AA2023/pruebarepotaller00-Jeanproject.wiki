@@ -6,4 +6,4 @@ La programación es muy amplia y existen muchas formas de programar. Es tan ampl
 
 El paradigma con el que nos enseñan a programar, a la mayoría, es secuencial o estructurado. Es decir, las instrucciones van de arriba hacia abajo, una después de la otra. Simplemente damos una orden, luego otra, leemos unos datos, lo manipulamos con alguna operación, ponemos una condicional para validar ese resultado y, según esos resultados, mándanos una cosa u otra. De arriba hacia abajo, así aprendimos todos a programar.
 
-[https://view.genial.ly/64372f8c7736180019069469/interactive-content-abstraccion-la-poo](Mapa Mental)
+[Mapa Mental](https://view.genial.ly/64372f8c7736180019069469/interactive-content-abstraccion-la-poo)
