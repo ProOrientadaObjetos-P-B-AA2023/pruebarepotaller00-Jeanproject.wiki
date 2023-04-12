@@ -14,5 +14,6 @@ Una abstracción se enfoca en la visión externa de un objeto,  separa el compor
 
 [Mapa Mental](https://view.genial.ly/64372f8c7736180019069469/interactive-content-abstraccion-la-poo)
 
+# Encapsulamiento
 
 [Mapa Mental2](https://view.genial.ly/64372f8c7736180019069469/interactive-content-abstraccion-la-poo)
