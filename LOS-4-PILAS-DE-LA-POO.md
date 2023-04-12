@@ -15,3 +15,7 @@ El paradigma con el que nos enseñan a programar, a la mayoría, es secuencial o
 # Encapsulamiento
 
 [Mapa Mental2](https://view.genial.ly/64372f8c7736180019069469/interactive-content-abstraccion-la-poo)
+
+# Polimorfismo
+
+[Mapa Mental3](https://view.genial.ly/64372f8c7736180019069469/interactive-content-abstraccion-la-poo)
