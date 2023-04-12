@@ -1,6 +1,5 @@
 ## Programación Orientada a Objetos (POO) 
-
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DDlphYPc_HKk&psig=AOvVaw327erGmtucr4f67j8BieSK&ust=1681425156321000&source=images&cd=vfe&ved=0CBEQjRxqFwoTCLjX_47Opf4CFQAAAAAdAAAAABAa)
+![](https://sutilweb.com/wp-content/uploads/2021/08/Lenguajes-de-programacion.jpg)
 
 
 La programación es muy amplia y existen muchas formas de programar. Es tan amplia, que a muchas personas les estresa aprender programación. Sin embargo, cada programador tiene un estilo diferente de programar, y en términos generales, a eso se le llama paradigma.
