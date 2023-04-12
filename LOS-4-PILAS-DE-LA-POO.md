@@ -1,4 +1,4 @@
-## Programación Orientada a Objetos (POO) 
+## ¿Qué es POO? (POO) 
 ![](https://sutilweb.com/wp-content/uploads/2021/08/Lenguajes-de-programacion.jpg)
 
 
